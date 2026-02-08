@@ -27,6 +27,7 @@ app.add_middleware(
 SUPABASE_URL = os.environ.get("SUPABASE_URL")
 SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+HUGGINGFACE_API_KEY = os.environ.get("HUGGINGFACE_API_KEY")
 
 # 3. SETUP CLOUD BRAIN
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
@@ -38,7 +39,10 @@ llm = ChatGroq(
     api_key=GROQ_API_KEY
 )
 
-embeddings = FastEmbedEmbeddings(model_name="BAAI/bge-small-en-v1.5")
+embeddings = HuggingFaceInferenceAPIEmbeddings(
+    api_key=HUGGINGFACE_API_KEY,
+    model_name="sentence-transformers/all-MiniLM-L6-v2"
+)
 
 # Connect to Supabase Table
 vector_store = SupabaseVectorStore(

@@ -1,3 +1,4 @@
-- [ ] Update requirements.txt to use lightweight libraries
-- [ ] Update main.py to use FastEmbedEmbeddings
+- [ ] Update requirements.txt to remove heavy libraries and use HuggingFace API
+- [ ] Update main.py to use HuggingFaceInferenceAPIEmbeddings
+- [ ] Add HUGGINGFACE_API_KEY environment variable
 - [ ] Push changes to GitHub
