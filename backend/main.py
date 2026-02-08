@@ -6,7 +6,7 @@ from pydantic import BaseModel
 
 # Cloud Libraries
 from langchain_community.llms import ChatGroq
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings import FastEmbedEmbeddings
 from langchain_community.vectorstores import SupabaseVectorStore
 from supabase import create_client
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -38,7 +38,7 @@ llm = ChatGroq(
     api_key=GROQ_API_KEY
 )
 
-embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+embeddings = FastEmbedEmbeddings(model_name="BAAI/bge-small-en-v1.5")
 
 # Connect to Supabase Table
 vector_store = SupabaseVectorStore(

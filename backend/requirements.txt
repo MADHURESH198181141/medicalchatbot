@@ -4,8 +4,7 @@ python-multipart
 langchain
 langchain-community
 langchain-groq
-langchain-huggingface
+fastembed
 supabase
-sentence-transformers
 python-dotenv
 pypdf
