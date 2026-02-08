@@ -1,0 +1,15 @@
+# Ignore Database (Huge files)
+backend/chroma_db/
+backend/chroma_db
+chroma.sqlite3
+
+# Ignore Virtual Environments & Node Modules
+venv/
+node_modules/
+.next/
+__pycache__/
+
+# Ignore Environment Keys (Security)
+.env
+.env.local
+
